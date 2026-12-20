@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/raeesa2627/Leetcode-DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/raeesa2627/Leetcode-DSA/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/raeesa2627/Leetcode-DSA/tree/master/2097-valid-arrangement-of-pairs) |
+| [2104-sum-of-subarray-ranges](https://github.com/raeesa2627/Leetcode-DSA/tree/master/2104-sum-of-subarray-ranges) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/raeesa2627/Leetcode-DSA/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2256-minimum-average-difference](https://github.com/raeesa2627/Leetcode-DSA/tree/master/2256-minimum-average-difference) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/raeesa2627/Leetcode-DSA/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
@@ -385,6 +386,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/raeesa2627/Leetcode-DSA/tree/master/0032-longest-valid-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/raeesa2627/Leetcode-DSA/tree/master/1096-brace-expansion-ii) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/raeesa2627/Leetcode-DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [2104-sum-of-subarray-ranges](https://github.com/raeesa2627/Leetcode-DSA/tree/master/2104-sum-of-subarray-ranges) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/raeesa2627/Leetcode-DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
 |  |
@@ -478,4 +480,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/raeesa2627/Leetcode-DSA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/raeesa2627/Leetcode-DSA/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
